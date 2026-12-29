@@ -4,8 +4,8 @@
 class Stack < Formula
   desc "Terminal dashboard for running a multi-service development stack"
   homepage "https://github.com/CaliLuke/autok-stack"
-  url "https://github.com/CaliLuke/autok-stack/releases/download/v0.3.1/autok-stack-0.3.1.tar.gz"
-  sha256 "eaaf527c1949c1fb6d898f1e78a6916ec57e2841b240e05a7e6ad9b8e9234442"
+  url "https://github.com/CaliLuke/autok-stack/releases/download/v0.4.0/autok-stack-0.4.0.tar.gz"
+  sha256 "4530a346d8324dfb0de8255cbec25da29c3bd85a08ccfd16aac772b7c8d52f9a"
   license "MIT"
 
   depends_on "go" => :build
